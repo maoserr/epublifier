@@ -22,7 +22,7 @@
   "devDependencies": {
     "@mozilla/readability": "^0.6.0",
     "@types/content-type": "^1.1.9",
-    "@types/papaparse": "^5.5.2",
+    "@types/papaparse": "^5.5.3",
     "@types/prismjs": "^1.26.6",
     "@types/webextension-polyfill": "^0.12.6",
     "@vue/compiler-sfc": "^3.4.30",
@@ -34,9 +34,9 @@
     "ts-loader": "^9.6.2",
     "typescript": "^5.9.3",
     "vue-loader": "^17.4.2",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.5",
     "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^6.1.0"
+    "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
     "@codemirror/lang-javascript": "^6.2.5",
@@ -46,14 +46,14 @@
     "buffer": "^6.0.3",
     "codemirror": "^6.0.2",
     "content-type": "^1.0.5",
-    "papaparse": "^5.7.1",
+    "papaparse": "^5.7.2",
     "path-browserify": "^1.0.1",
     "primeflex": "^3.3.1",
     "primeicons": "^7.0.0",
     "primevue": "^3.53.1",
     "prismjs": "^1.30.0",
     "tsepub": "^1.1.31",
-    "vue": "^3.5.46",
+    "vue": "^3.5.48",
     "vue-codemirror": "^6.1.1",
     "vue-prism-editor": "^2.0.0-alpha.2",
     "webextension-polyfill": "^0.12.0"
